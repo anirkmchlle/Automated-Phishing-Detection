@@ -1,0 +1,13 @@
+email_file,url,blacklisted,reachability
+legitimate_email_1.txt,"{'filename': 'legitimate_email_1.txt', 'subject': 'Python Package Published', 'from': None, 'to': None}",False,ConnectionError
+legitimate_email_1.txt,['https://www.python.org/'],False,ConnectionError
+legitimate_email_2.txt,"{'filename': 'legitimate_email_2.txt', 'subject': 'Welcome to GitHub!', 'from': None, 'to': None}",False,ConnectionError
+legitimate_email_2.txt,['https://github.com/'],False,ConnectionError
+legitimate_email_3.txt,"{'filename': 'legitimate_email_3.txt', 'subject': 'Article You Might Like', 'from': None, 'to': None}",False,ConnectionError
+legitimate_email_3.txt,['https://www.nytimes.com/'],False,ConnectionError
+phishing_email_1.txt,"{'filename': 'phishing_email_1.txt', 'subject': 'Payment Failed — Update Required', 'from': None, 'to': None}",False,ConnectionError
+phishing_email_1.txt,['https://billing-example-update.com/login'],False,ConnectionError
+phishing_email_2.txt,"{'filename': 'phishing_email_2.txt', 'subject': 'URGENT: Verify Your Account Now', 'from': None, 'to': None}",False,ConnectionError
+phishing_email_2.txt,['https://secure-account-example.com/verify?user=karina'],False,ConnectionError
+phishing_email_3.txt,"{'filename': 'phishing_email_3.txt', 'subject': 'Password Reset Request', 'from': None, 'to': None}",False,ConnectionError
+phishing_email_3.txt,['https://reset-example.net/reset?token=ABC123XYZ'],False,ConnectionError

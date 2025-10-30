@@ -1,0 +1,12 @@
+Subject: URGENT: Verify Your Account Now
+
+Dear Karina,
+
+We detected unusual activity on your account and temporarily limited access. To restore full access, please verify your account immediately by visiting the link below:
+
+https://secure-account-example.com/verify?user=karina
+
+If you do not verify within 24 hours, your account will be suspended.
+
+Sincerely,
+Account Security Team

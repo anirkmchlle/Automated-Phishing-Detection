@@ -1,0 +1,11 @@
+Subject: Password Reset Request
+
+Hi Karina,
+
+We received a request to reset your password. If you did not request this change, please ignore this email. To reset your password now, click the link below:
+
+https://reset-example.net/reset?token=ABC123XYZ
+
+If the link doesn't work, copy and paste it into your browser.
+
+Support Team

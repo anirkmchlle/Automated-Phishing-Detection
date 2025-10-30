@@ -1,0 +1,9 @@
+Subject: Welcome to GitHub!
+
+Hi Karina,
+
+Thanks for signing up for GitHub. To get started, visit your dashboard:
+https://github.com/
+
+Happy coding,
+The GitHub Team

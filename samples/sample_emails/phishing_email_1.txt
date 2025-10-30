@@ -1,0 +1,10 @@
+Subject: Payment Failed — Update Required
+
+Hello,
+
+Your recent payment failed. Update your billing information immediately to continue your service:
+https://billing-example-update.com/login
+
+Failure to update will result in account suspension.
+
+Billing Department

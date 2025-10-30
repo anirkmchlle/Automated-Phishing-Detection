@@ -1,0 +1,9 @@
+Subject: Python Package Published
+
+Hello,
+
+Your package release was successful. View the release notes here:
+https://www.python.org/
+
+Regards,
+Python Packaging
